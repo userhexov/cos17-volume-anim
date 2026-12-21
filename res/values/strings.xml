@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">COS17 Volume Anim</string>
+    <string name="module_description">Пружинная анимация появления регулятора громкости: капсула вытекает из края экрана, раскрывается и заполняется.</string>
+
+    <string-array name="xposed_scope">
+        <item>com.android.systemui</item>
+    </string-array>
+</resources>
